@@ -44,7 +44,8 @@ Canvas Studio is a simple drawing application developed using HTML, CSS and Java
 - JavaScript
 
 ## Output
-![My Drawing](image.png)
+<img width="403" height="428" alt="Screenshot 2026-12-05 193229" src="https://github.com/user-attachments/assets/2c5f4f2c-67a3-42b4-80b9-6319eea189c5" />
+
 
 
 ## RESULT
