@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:5/12/26
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -22,11 +22,29 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+# Canvas Studio - Drawing App
 
+## About
+Canvas Studio is a simple drawing application developed using HTML, CSS and JavaScript.
 
+## Features
+- Freehand Drawing
+- Line Tool
+- Rectangle Tool
+- Circle Tool
+- Eraser Tool
+- Color Picker
+- Brush Size Adjustment
+- Undo and Clear Options
+- Download Drawing
 
-## OUTPUT
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
+## Output
+![My Drawing](image.png)
 
 
 ## RESULT
